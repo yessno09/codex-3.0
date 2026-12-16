@@ -1,3 +1,9 @@
+# PS0 Part A: 8 Pen Questions' Solutions
+
+Solutions to the 8 pen-and-paper questions (neural networks, gradient descent, loss functions and basic ideas of machine learning) are submitted in [solutions.md](./solutions.md).
+
+
+
 # PS0 Part B: CIFAR-100 Hyperparameter Tuning
 
 ## Result
