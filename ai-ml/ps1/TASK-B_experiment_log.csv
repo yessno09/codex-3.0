@@ -1,0 +1,9 @@
+run,notes,k,pca_components,variance_kept,init,n_init,max_iter,inertia,sil_own,sil_common,seconds,ari,nmi,purity,matched_acc
+1,"Baseline K-Means (K=10, raw 784D pixels)",10,None (784D),1.0,k-means++,10,300,389395.2,0.0585,0.0843,14.28,0.3791,0.5017,0.5887,0.5374
+2,Exp 2: PCA 50 components before K-Means (denoise 784D pixels),10,50,0.832,k-means++,10,300,300663.6,0.0851,0.0851,2.04,0.3838,0.5037,0.5921,0.5378
+3,Exp 3: PCA 30 components before K-Means (stronger compression),10,30,0.74,k-means++,10,300,252681.8,0.1072,0.0886,2.01,0.386,0.516,0.6009,0.5531
+4,Exp 4: PCA 15 components before K-Means,10,15,0.589,k-means++,10,300,175583.2,0.1374,0.0843,1.54,0.3672,0.4871,0.5822,0.5338
+5,Exp 5: PCA 10 components before K-Means,10,10,0.497,k-means++,10,300,130509.4,0.1672,0.0861,1.47,0.3554,0.4799,0.5804,0.5312
+6,Exp 6: PCA 50 components + 25 restarts,10,50,0.832,k-means++,25,300,300612.7,0.0847,0.0847,5.05,0.3811,0.5014,0.5917,0.5455
+7,Exp 7: PCA 40 components + 25 restarts,10,40,0.794,k-means++,25,300,281031.8,0.0915,0.0848,2.63,0.3804,0.5002,0.5915,0.5457
+8,Exp 8: PCA 10 components + 30 restarts,10,10,0.497,k-means++,30,300,130507.3,0.1673,0.0861,1.98,0.3571,0.481,0.5823,0.5333
