@@ -1,0 +1,9 @@
+label,airplane,alarm_bell_ringing,church_bells,crying_baby,door_wood_knock+knock,engine+engine_idling,footsteps,frying,glass_breaking,hand_saw,insects,pouring_water,rain,siren,thunderstorm,vacuum_cleaner,water_drops,wind
+blender,0,19,0,0,0,0,0,7,6,0,0,6,0,0,0,0,0,0
+chainsaw,0,0,0,7,0,0,20,0,0,0,0,0,6,0,0,0,0,7
+coughing+cough,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,8,8,16
+crackling_fire,0,0,0,0,7,0,0,0,0,0,0,0,7,0,6,0,0,20
+crow,20,0,0,0,0,0,7,0,0,0,0,0,6,0,7,0,0,0
+phone,0,0,0,4,10,0,0,0,0,3,3,0,0,0,0,0,0,0
+pig,0,0,20,0,0,7,0,0,0,0,0,0,7,6,0,0,0,0
+sneezing,0,0,0,0,0,0,8,0,0,0,0,16,0,0,8,8,0,0

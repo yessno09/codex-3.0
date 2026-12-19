@@ -1,0 +1,7 @@
+method,matched,changed,gap,eligible,chosen
+Baseline: MFCC mean + Euclidean,73.3,58.9,14.4,True,False
+Change 1: MFCC mean + cosine,72.2,62.2,10.0,True,False
+Change 2: MFCC mean+std + Euclidean,74.4,52.2,22.2,True,False
+Extra: mean + delta-mean + Euclidean,73.3,58.9,14.4,True,False
+"Extra: mean, z-scored + Euclidean",66.7,51.1,15.6,False,False
+"Combo: mean+std, z-scored, cosine",75.6,66.7,8.9,True,True

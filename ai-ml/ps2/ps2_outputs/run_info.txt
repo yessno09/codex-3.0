@@ -1,0 +1,10 @@
+dataset revision: c010fc41dcc7f82bf432983d70f19d05fa0b09d5
+validation seed: 42
+test seed: 2026
+episodes per split: 30
+sample rate: 16000
+n_mfcc: 20
+n_fft: 512
+hop: 160
+n_mels: 40
+final method (chosen on validation): Combo: mean+std, z-scored, cosine

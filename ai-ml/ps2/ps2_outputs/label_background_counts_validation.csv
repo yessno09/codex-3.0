@@ -1,0 +1,6 @@
+label,alarm_bell_ringing,door_wood_knock+knock,drinking_sipping,footsteps,frying,glass_breaking,keyboard_typing+keyboard,pouring_water,rain,street_music,thunderstorm,toilet_flush,water_drops
+doorslam,1,16,0,2,0,0,0,0,1,0,0,0,0
+drawer,0,1,0,1,16,0,2,0,0,0,0,0,0
+keysdrop,0,0,14,0,0,0,1,0,0,0,0,0,0
+pageturn,0,0,0,0,0,0,0,1,2,1,16,0,0
+throatclearing+clearthroat,0,16,0,0,0,1,0,0,0,0,0,2,1

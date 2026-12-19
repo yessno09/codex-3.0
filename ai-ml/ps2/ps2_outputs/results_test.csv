@@ -1,0 +1,8 @@
+Method,Matched accuracy (%),Changed accuracy (%),Gap (percentage points)
+Baseline: MFCC mean + Euclidean,63.3,50.0,13.3
+Change 1: MFCC mean + cosine,60.0,52.2,7.8
+Change 2: MFCC mean+std + Euclidean,64.4,50.0,14.4
+Extra: mean + delta-mean + Euclidean,63.3,50.0,13.3
+"Extra: mean, z-scored + Euclidean",58.9,53.3,5.6
+"Combo: mean+std, z-scored, cosine",72.2,47.8,24.4
+"FINAL (chosen on validation): Combo: mean+std, z-scored, cosine",72.2,47.8,24.4
