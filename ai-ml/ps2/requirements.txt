@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+librosa
+soundfile
+huggingface_hub
+tqdm
+ipython
+jupyter
